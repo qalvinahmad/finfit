@@ -41,7 +41,7 @@ on the weekly calendar, and your level and streak are shown on the home screen.
 - **Workout day detail** — focus, duration, target muscles and an exercise list with sets, reps and
   equipment, then a guided training session.
 - **Muscle-group library** — exercises grouped by chest, back, legs, shoulders, arms and core.
-- **Cloud sync** — sessions, progress and settings stored in Supabase with sign-in.
+- **Cloud sync** — workout sessions and progress stored in Supabase with sign-in.
 - **Fitbit connection** — link a Fitbit account from Settings (token exchange runs server-side).
 - **Settings** — notifications, sound, language (10 languages), measurement units and theme.
 
