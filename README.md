@@ -8,7 +8,7 @@
     <img src="https://img.shields.io/badge/Supabase-Auth%20%26%20DB-3ECF8E?logo=supabase&logoColor=fff" alt="Supabase" />
     <img src="https://img.shields.io/badge/Fitbit-Web%20API-00B0B9?logo=fitbit&logoColor=fff" alt="Fitbit" />
   </p>
-  <p><a href="https://galaxystore.samsung.com/detail/com.alvinahmad.finfit"><b>Galaxy Store</b></a></p>
+  <p><a href="https://qalvinahmad.github.io/finfit/"><b>Website</b></a></p>
 </div>
 
 ### 🇮🇩 Ringkasan
